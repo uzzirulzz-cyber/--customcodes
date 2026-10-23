@@ -1,10 +1,11 @@
 ---
-title: "Nerfies: Deformable Neural Radiance Fields"
+title: Customcodes
 emoji: 🧠
 colorFrom: yellow
 colorTo: indigo
 sdk: static
 pinned: false
+short_description: openai
 ---
 
 # Nerfies
